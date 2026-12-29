@@ -1,0 +1,10 @@
+project: savantenvs/claripy
+target: fuzz-pickle
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-pickle/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-pickle
+    libfuzzer: true
+    max_length: 512
+    timeout: 20

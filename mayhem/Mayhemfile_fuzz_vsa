@@ -1,0 +1,10 @@
+project: savantenvs/claripy
+target: fuzz-vsa
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-vsa/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-vsa
+    libfuzzer: true
+    max_length: 512
+    timeout: 20

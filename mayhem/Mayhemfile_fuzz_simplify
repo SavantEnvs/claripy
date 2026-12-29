@@ -1,0 +1,10 @@
+project: savantenvs/claripy
+target: fuzz-simplify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-simplify/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-simplify
+    libfuzzer: true
+    max_length: 512
+    timeout: 20
